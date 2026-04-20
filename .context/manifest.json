@@ -1,0 +1,100 @@
+{
+  "project": "demo",
+  "version": "1.0.0",
+  "last_sync": "2026-04-20T01:40:37+00:00",
+  "source_graph": {
+    "project_id": "project:xcone365i9dwwoscwhil",
+    "requirements_count": 0,
+    "modules_count": 0,
+    "tech_decisions_count": 0,
+    "runes_count": 0,
+    "skills_count": 0
+  },
+  "files": {
+    "AGENTS.md": {
+      "hash": "sha256:da55fbc229a9a994",
+      "source": "generated",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "manifest.json": {
+      "hash": "sha256:762bff6a009a3b80",
+      "source": "manifest",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "runes/_index.md": {
+      "hash": "sha256:e3cf0a1fa91aee7e",
+      "source": "generated",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/frontend/vue3_composition_api.md": {
+      "hash": "sha256:3d767bab91359e3f",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/frontend/pinia_store_patterns.md": {
+      "hash": "sha256:0142eb9b81cd0b49",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/frontend/component_structure.md": {
+      "hash": "sha256:d5155bb971e03f15",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/backend/fastify_route_patterns.md": {
+      "hash": "sha256:e45820bb8059b387",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/backend/hexagonal_architecture.md": {
+      "hash": "sha256:d9ecc9078096d8db",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/backend/error_handling.md": {
+      "hash": "sha256:7bd1a32f12e3baf3",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/shared/typescript_conventions.md": {
+      "hash": "sha256:8783ab7ae3e1148b",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/shared/testing_strategy.md": {
+      "hash": "sha256:f436126dd5e6d3b9",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "skills/_index.md": {
+      "hash": "sha256:cb4a70dbc1edbfa5",
+      "source": "generated",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "tools/mcp/jira.tool.md": {
+      "hash": "sha256:40d0f1a3669bbfd6",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "tools/mcp/figma.tool.md": {
+      "hash": "sha256:3c5abe5c7b1c291c",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "tools/mcp/sentry.tool.md": {
+      "hash": "sha256:5604210643fb7174",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "tools/config/mcp_servers.json": {
+      "hash": "sha256:0dd90314ec982b48",
+      "source": "static",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    },
+    "tools/_index.md": {
+      "hash": "sha256:ea717b6520918490",
+      "source": "generated",
+      "generated_at": "2026-04-20T01:40:37+00:00"
+    }
+  }
+}
